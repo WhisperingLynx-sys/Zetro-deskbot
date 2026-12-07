@@ -28,6 +28,7 @@ It also features a built-in Wi-Fi Access Point web dashboard for seamless manual
 | **Charge Controller**| TP4056 USB-C Module with Protection | 1 | LiPo charging and discharge protection |
 | **Power Switch** | SS12D00 SPDT Mini Slide Switch | 1 | System hardware ON/OFF toggle |
 | **Feedback (Opt.)** | 5V Active Buzzer / Mini Vibration Disc | 1 | Haptic and audio responses |
+| **Audio Amplifier** | PAM8403 Mini Audio Amplifier Module | 1 | Low cost amplifier |
 
 ---
 
